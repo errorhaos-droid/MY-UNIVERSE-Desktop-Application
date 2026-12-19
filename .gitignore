@@ -1,0 +1,10 @@
+node_modules/
+*.db
+*.db-wal
+*.db-shm
+
+# electron-builder
+dist/
+release/
+*.blockmap
+latest*.yml
